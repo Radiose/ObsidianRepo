@@ -52,4 +52,6 @@ $= \sum_{j=0}^{N}x_{n_{j}} \mathbb{1}_{[0,N]}(n_{j})+\sum_{j=0}^{N}x_{m_{j}}\mat
 
 
 
-Recall that $\sum_{j=0}^{N}x_{{j}} \xrightarrow[N \to \infty]{}\sum_{j=0}^\infty x_{j}$, so similarly,  $\sum_{j=0}^N x_{n_{j}}\mathbb{1}_{[0,N]}(n_{j})\xrightarrow[N \to \infty]{}\sum_{j=0}^{\infty}x_{n_{j}}$ 
+Recall that $\sum_{j=0}^{N}x_{{j}}$ converges, so similarly,  $\sum_{j=0}^N x_{n_{j}}\mathbb{1}_{[0,N]}(n_{j})\xrightarrow[N \to \infty]{}\sum_{j=0}^{\infty}x_{n_{j}}$ and $\sum_{j=0}^{N}x_{m_{j}}\mathbb{1}_{[0,N]}(m_{j}) \xrightarrow[N \to \infty]{}\sum_{j=0}^{\infty}x_{n_{j}}$ 
+
+$\implies \sum_{j=0}^{N} \lvert x_{j} \rvert=\sum_{j=0}^{N}$
