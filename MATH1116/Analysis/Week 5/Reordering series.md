@@ -25,8 +25,26 @@ Then, $\left\lvert  \sum_{j=0}^n x_{j}-\sum_{j=0}^n x_{\pi_{j}}  \right\rvert=\l
 $\leq \sum_{j=N\epsilon+1}^n \lvert x_{j} \rvert+\sum_{m >N\epsilon}^{max \pi_{j} \\ 0 \leq j \leq \pi}|x_{m}|<2\epsilon$
 
 # Theorem 2 
-Let $\sum_{j=1}^{\infty}x_{j}$ converge and $\sum_{j=1}^\infty \lvert x_{j} \rvert$ diverge. Let $x \in \mathbb{R}$. Then, there exists some $\pi:\mathbb{N} \to \mathbb{N}$ such that $\sum_{j=1}^\infty x_{\pi_{j}}$ converges, and $\sum_{j=1}^{\infty}x_{\pi_{j}}=x$,
+Let $\sum_{j=1}^{\infty}x_{j}$ converge and $\sum_{j=1}^\infty \lvert x_{j} \rvert$ diverge. Let $x \in \mathbb{R}$. Then, there exists some $\pi:\mathbb{N} \to \mathbb{N}$ such that $\sum_{j=1}^\infty x_{\pi_{j}}$ converges, and $\sum_{j=1}^{\infty}x_{\pi_{j}}=x$.
 
+This theorem basically states that non absolute convergence can be reordered to get any real number $x$.
 
+### Proof 
+#### P1
+Let $\sum_{j=0}^\infty x_{j}$ converge, but $\sum_{j=0}^\infty \lvert x_{j} \rvert$ diverge. 
+Let $x \in \mathbb{R}$. Define $S_{+}:=\{ n \in \mathbb{N}|x_{n}\geq {0} \}$, and $S_{-}:= \{ n \in \mathbb{N}|x_{n}< 0 \}$.
 
-  
+We claim that $S_{+} \cup S_{-}=\mathbb{N}$, and $\lvert S_{+} \rvert= \lvert S_{-} \rvert=\infty$
+##### Proof
+
+Assume $\exists N \in \mathbb{N}\quad \forall n \in S_{+}\ \ n \leq N$
+$\implies \forall n>N\quad x_{n}<0$
+$\implies \sum_{j=N}^\infty x_{j}=-\sum_{j=N}^\infty \lvert x_{j} \rvert \implies \sum_{j=N} ^\infty \lvert x_{j} \rvert$
+
+Additionally, $\sup_{}S_{+}=\sup_{}S_{-}=\infty$ and we define terms $n_{j}$ and $m_{j}$ from $S_{+}$ and $S_{-}$. 
+$S_{+}=\{ n_{j}|j \in \mathbb{N} \}$ and $S_{-}=\{ m_{j}|j \in \mathbb{N} \}$ such that $n_{j+1}>n_{j}$ and $m_{j+1}>m_{j}$ $\forall j \in \mathbb{N}$.
+We demonstrate these series diverge. 
+
+Assume $\sum_{j=0}^\infty x_{n_{j}}$ converges.
+Let $N \in \mathbb{N}$, then $\sum_{j=0}^N x_{{j}}=\sum_{j=0}^{N}x_{{j}}\ \mathbb{1}_{S_{+}}(j)+\sum_{j=0}^{N}x_{{j}}\  \mathbb{1}_{S_{-}}(j)$
+$= \sum_{j=0}^{N}x_{n_{j}} \mathbb{1}_{[0,N]}(n_{j})+\sum_{j=0}^{N}x_{m_{j}}\mathbb{1}_{[0,N]}(m_{j})$
