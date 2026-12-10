@@ -39,7 +39,7 @@ We claim that $S_{+} \cup S_{-}=\mathbb{N}$, and $\lvert S_{+} \rvert= \lvert S_
 
 Assume $\exists N \in \mathbb{N}\quad \forall n \in S_{+}\ \ n \leq N$
 $\implies \forall n>N\quad x_{n}<0$
-$\implies \sum_{j=N}^\infty x_{j}=-\sum_{j=N}^\infty \lvert x_{j} \rvert \implies \sum_{j=N} ^\infty \lvert x_{j} \rvert$
+$\implies \sum_{j=N}^\infty x_{j}=-\sum_{j=N}^\infty \lvert x_{j} \rvert \implies \sum_{j=N} ^\infty \lvert x_{j} \rvert$ converges, which contradicts out assumptions. 
 
 Additionally, $\sup_{}S_{+}=\sup_{}S_{-}=\infty$ and we define terms $n_{j}$ and $m_{j}$ from $S_{+}$ and $S_{-}$. 
 $S_{+}=\{ n_{j}|j \in \mathbb{N} \}$ and $S_{-}=\{ m_{j}|j \in \mathbb{N} \}$ such that $n_{j+1}>n_{j}$ and $m_{j+1}>m_{j}$ $\forall j \in \mathbb{N}$.
@@ -47,4 +47,9 @@ We demonstrate these series diverge.
 
 Assume $\sum_{j=0}^\infty x_{n_{j}}$ converges.
 Let $N \in \mathbb{N}$, then $\sum_{j=0}^N x_{{j}}=\sum_{j=0}^{N}x_{{j}}\ \mathbb{1}_{S_{+}}(j)+\sum_{j=0}^{N}x_{{j}}\  \mathbb{1}_{S_{-}}(j)$
-$= \sum_{j=0}^{N}x_{n_{j}} \mathbb{1}_{[0,N]}(n_{j})+\sum_{j=0}^{N}x_{m_{j}}\mathbb{1}_{[0,N]}(m_{j})$
+
+$= \sum_{j=0}^{N}x_{n_{j}} \mathbb{1}_{[0,N]}(n_{j})+\sum_{j=0}^{N}x_{m_{j}}\mathbb{1}_{[0,N]}(m_{j})$ - these are basically the sum of positive and negative terms up to the $N$th term. 
+
+
+
+Recall that $\sum_{j=0}^{N}x_{{j}} \xrightarrow[N \to \infty]{}\sum_{j=0}^\infty x_{j}$, so similarly,  $\sum_{j=0}^N x_{n_{j}}\mathbb{1}_{[0,N]}(n_{j})\xrightarrow[N \to \infty]{}\sum_{j=0}^{\infty}x_{n_{j}}$ 
