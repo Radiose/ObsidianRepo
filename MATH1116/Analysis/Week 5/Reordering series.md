@@ -75,4 +75,6 @@ Additionally, $\pi_{k}(\{ 0,1,\dots,m_{k} \})=\{ n_{0},\dots,n_{k(k)} \}\cup \{ 
 functions $k,l:\mathbb{N}\to \mathbb{N}$.
 
 In case (1), we know that $x < \sum_{j=0}^{M_{k}}x_{\pi({j})}=\sum_{j=0}^{M_{k-1}}x_{\pi(j)}+x_{\pi(M_{k})}< x+x_{\pi(M_{k})}$
-$\implies \left\lvert  \sum_{j=0}^{M_{k}}x_{\pi(j)}-x  \right\rvert< \lvert x_{\pi(M_{k})} \rvert \xrightarrow[k \to \infty]{}0$ by convergence of $\sum_{j=0}^{\infty}x_{n}$
+$\implies \left\lvert  \sum_{j=0}^{M_{k}}x_{\pi(j)}-x  \right\rvert< \lvert x_{\pi(M_{k})} \rvert \xrightarrow[k \to \infty]{}0$ by convergence of $\sum_{j=0}^{\infty}x_{n}$, and because $\lim_{ k \to \infty }x_{\pi(M_{k})}={\lim_{ n \to \infty }}x_{n}=0$.
+
+Thus, $\sum_{j=0}^{\infty}x_{\pi(j)}=x$.
