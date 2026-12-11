@@ -141,19 +141,9 @@
               "icon": "lucide-file",
               "title": "PhB supplementary form"
             }
-          },
-          {
-            "id": "579cb67dca3eaa89",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -348,11 +338,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "19c8205a20ddc348",
+  "active": "289e17acd2d771ef",
   "lastOpenFiles": [
+    "COMP2610/Week 3/joint entropy.md",
+    "PhB supplementary form.md",
     "MATH1116/Analysis/Week 5/Reordering series.md",
     "COMP2610/Week 9/Discrete channel.md",
-    "PhB supplementary form.md",
     "COMP2610/Week 6/the source coding theorem.md",
     "COMP2610/Week 11/Hamming code.md",
     "COMP3670/Week 3/The fundamental theorem of statistical learning theory(binary loss).md",
@@ -368,7 +359,6 @@
     "COMP2610/Week 10/joint typicality.md",
     "COMP2610/Week 10/block code.md",
     "COMP2610/Week 3/conditional entropy.md",
-    "COMP2610/Week 3/joint entropy.md",
     "COMP3670/Week 12/neural network.md",
     "COMP2610/Week 9/Communication over noisy channels.md",
     "COMP2610/Week 9/channel capacity.md",

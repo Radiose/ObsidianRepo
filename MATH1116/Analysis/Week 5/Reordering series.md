@@ -54,4 +54,25 @@ $= \sum_{j=0}^{N}x_{n_{j}} \mathbb{1}_{[0,N]}(n_{j})+\sum_{j=0}^{N}x_{m_{j}}\mat
 
 Recall that $\sum_{j=0}^{N}x_{{j}}$ converges, so similarly,  $\sum_{j=0}^N x_{n_{j}}\mathbb{1}_{[0,N]}(n_{j})\xrightarrow[N \to \infty]{}\sum_{j=0}^{\infty}x_{n_{j}}$ and $\sum_{j=0}^{N}x_{m_{j}}\mathbb{1}_{[0,N]}(m_{j}) \xrightarrow[N \to \infty]{}\sum_{j=0}^{\infty}x_{n_{j}}$ 
 
-$\implies \sum_{j=0}^{N} \lvert x_{j} \rvert=\sum_{j=0}^{N}$
+$\implies \sum_{j=0}^{N} \lvert x_{j} \rvert=\sum_{j=0}^{N} x_{j}\mathbb{1}_{S_{+}}(j)- \sum_{j=0}^{N} x_{j} \mathbb{1}_{S_{-}}(j) \xrightarrow[N \to \infty]{} \sum_{j=0}^\infty x_{n_{j}}- \sum_{j=0}x_{m_{j}}$ which is a convergent series, and thus contradicts the assumption.
+
+Thus, $\sum_{j=0}^{N} x_{n_{j}} \xrightarrow[N \to \infty]{}\infty$ and $\sum_{j=0}^{N}x_{m_{j}}\xrightarrow[N \to \infty]{}-\infty$
+
+#### P2
+
+Let $x \in \mathbb{R}$.
+Pick $N_{0} \in \mathbb{N}$ to be the smallest integer such that $\sum_{j=0}^{N}x_{n_{j}}>x$. Additionally, define $\pi(0)=n_{0},\pi(1)=n_{1},\dots,\pi (N_{0})=n_{N_{0}}$.
+Because $\sum_{j=0}^{N}x_{m_{j}}\xrightarrow[N \to \infty]{}-\infty$, choose $N_{1} \in \mathbb{N}$ to be the smallest integer such that $\sum_{j=0}^{N_{0}}x_{n_{j}}+ \sum_{j=0}^{N_{1}} x_{m_{j}}<x$.
+
+We then define $\pi(N_{0}+1)=m_{0}, \pi(N_{0}+2)=m_{1},\dots,\pi(N_{0}+N_{1}+1)=m_{N_{1}}$.
+Inductively, this gives an increasing sequence $(m_{k})_{k \in \mathbb{N}}\in \mathbb{N}^\mathbb{N}$ and some (constructive) map $\pi_{k}: \{ 0,1\dots,M_{k} \} \to \mathbb{N}$ such that $\forall k \in \mathbb{N}$, one of the following hold:
+
+
+$\sum_{j=0}^{M_{k-1}}x_{\pi(j})>x$ and $\sum_{j=0}^{M_{k-1}} x_{\pi(j)}<x$ which we denote $(1)$ 
+or $(2): \sum_{j=0}^{M_{k-1}}x_{\pi(j)}>x$ and $\sum_{j=0}^{M_{k}} x_{\pi(j)}<x$ 
+
+Additionally, $\pi_{k}(\{ 0,1,\dots,m_{k} \})=\{ n_{0},\dots,n_{k(k)} \}\cup \{ m_{0},\dots,m_{l(k)} \}$ for increasing 
+functions $k,l:\mathbb{N}\to \mathbb{N}$.
+
+In case (1), we know that $x < \sum_{j=0}^{M_{k}}x_{\pi({j})}=\sum_{j=0}^{M_{k-1}}x_{\pi(j)}+x_{\pi(M_{k})}< x+x_{\pi(M_{k})}$
+$\implies \left\lvert  \sum_{j=0}^{M_{k}}x_{\pi(j)}-x  \right\rvert< \lvert x_{\pi(M_{k})} \rvert \xrightarrow[k \to \infty]{}0$ by convergence of $\sum_{j=0}^{\infty}x_{n}$
