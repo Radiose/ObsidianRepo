@@ -35,6 +35,6 @@ For this case, treat $t \in \mathbb{R}$ and $x \in \mathbb{R}^n$
 When we want to model diffusion, we can have a **diffusion coefficient** in front of the [[Laplacian operator]].
 IE
 $\partial_{t}u(t,x)=c(t,x)\Delta u(t,x)+\mu(t,x)\cdot \nabla_{x}u(t,x)+v(t,x)u(t,x)+F(t,x)$
-The $\mu$ dot product is the drift term that represents transport. In the context of heat diffusion, this would be something like a fan moving cool air from one region of the room to the other. The second to final term is a zero order term that is meant to model whether we have a region that increases or decreases cooling. The final term is meant to be external forces such as an air conditioner. 
+The $\mu$ dot product is the drift term that represents transport. In the context of heat diffusion, this would be something like a fan moving cool air from one region of the room to the other. The second to final term is a zero order term that is meant to model whether we have a region that increases or decreases cooling. The final term is meant to be external forces such as an air conditioner.  
 
 We are getting the value of $u$ as time passes. 
