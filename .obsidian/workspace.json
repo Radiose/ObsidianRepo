@@ -143,7 +143,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -338,10 +338,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "289e17acd2d771ef",
+  "active": "19c8205a20ddc348",
   "lastOpenFiles": [
-    "COMP3670/Week 11/gradient.md",
     "MATH1116/Analysis/Week 12/Introduction to diffusion equations.md",
+    "COMP3670/Week 11/gradient.md",
     "MATH1116/Analysis/Week 11/partial derivative.md",
     "MATH1116/Analysis/Week 5/Reordering series.md",
     "COMP2610/Week 3/joint entropy.md",
