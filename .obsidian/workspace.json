@@ -131,15 +131,17 @@
             "id": "19c8205a20ddc348",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "PhB supplementary form.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
+                "file": "ANU 2027 S1 ASC.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 135.83518694117237,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "PhB supplementary form"
+              "icon": "lucide-layout-dashboard",
+              "title": "ANU 2027 S1 ASC"
             }
           }
         ],
@@ -340,12 +342,14 @@
   },
   "active": "19c8205a20ddc348",
   "lastOpenFiles": [
+    "ANU S2 2027 ASC.md",
+    "ANU 2027 S1 ASC.canvas",
+    "PhB supplementary form.md",
     "MATH1116/Analysis/Week 12/Introduction to diffusion equations.md",
     "COMP3670/Week 11/gradient.md",
     "MATH1116/Analysis/Week 11/partial derivative.md",
     "MATH1116/Analysis/Week 5/Reordering series.md",
     "COMP2610/Week 3/joint entropy.md",
-    "PhB supplementary form.md",
     "COMP2610/Week 9/Discrete channel.md",
     "COMP2610/Week 6/the source coding theorem.md",
     "COMP2610/Week 11/Hamming code.md",
@@ -364,8 +368,6 @@
     "COMP2610/Week 3/conditional entropy.md",
     "COMP3670/Week 12/neural network.md",
     "COMP2610/Week 9/Communication over noisy channels.md",
-    "COMP2610/Week 9/channel capacity.md",
-    "COMP2610/Week 3/decomposability of entropy.md",
     "attachments/Pasted image 20261113184146.png",
     "attachments/Pasted image 20261113171441.png",
     "attachments/Pasted image 20261113171116.png",
@@ -377,7 +379,6 @@
     "attachments/Pasted image 20261108105139.png",
     "attachments/Pasted image 20261108104654.png",
     "attachments/Pasted image 20261107202622.png",
-    "Untitled.canvas",
     "templates",
     "Foundations of Calculus Hutchinson - Calculus (SPIVAK)/ch19-20",
     "MATH1116",

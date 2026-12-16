@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"dd97b13493a5b4b6","x":-395,"y":-164,"width":250,"height":60,"type":"text","text":"MATHEMATICS "},
+		{"id":"cf39b5339ba521bf","x":-18,"y":-165,"width":250,"height":60,"type":"text","text":"Machine learning"},
+		{"id":"d1fa4231f0f9b981","x":-180,"y":0,"width":250,"height":60,"type":"text","text":"Biology implementation"},
+		{"id":"8c484d5768b3f5ad","x":-50,"y":195,"width":250,"height":60,"type":"text","text":"[[reinforcement learning]]"},
+		{"id":"a35d49c11d9385d2","x":-437,"y":233,"width":250,"height":60,"type":"text","text":"How to make biology verifiable?"},
+		{"id":"79fb55e9c4a8cc7a","x":-109,"y":359,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[
+		{"id":"a9cd3718d09cd295","fromNode":"cf39b5339ba521bf","fromSide":"bottom","toNode":"d1fa4231f0f9b981","toSide":"top","fromEnd":"arrow"},
+		{"id":"961ede56407fb3ae","fromNode":"cf39b5339ba521bf","fromSide":"bottom","toNode":"8c484d5768b3f5ad","toSide":"top"},
+		{"id":"4703e6ed1c67f57a","fromNode":"8c484d5768b3f5ad","fromSide":"left","toNode":"a35d49c11d9385d2","toSide":"right"},
+		{"id":"a9a19e2303ae99e1","fromNode":"a35d49c11d9385d2","fromSide":"bottom","toNode":"79fb55e9c4a8cc7a","toSide":"top"}
+	]
+}
