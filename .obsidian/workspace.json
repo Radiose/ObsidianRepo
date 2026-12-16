@@ -131,17 +131,15 @@
             "id": "19c8205a20ddc348",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "ANU 2027 S1 ASC.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 135.83518694117237,
-                  "zoom": 0
-                }
+                "file": "Gift ideas.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "ANU 2027 S1 ASC"
+              "icon": "lucide-file",
+              "title": "Gift ideas"
             }
           }
         ],
@@ -342,9 +340,9 @@
   },
   "active": "19c8205a20ddc348",
   "lastOpenFiles": [
-    "ANU S2 2027 ASC.md",
-    "ANU 2027 S1 ASC.canvas",
     "PhB supplementary form.md",
+    "ANU 2027 S1 ASC.canvas",
+    "ANU S2 2027 ASC.md",
     "MATH1116/Analysis/Week 12/Introduction to diffusion equations.md",
     "COMP3670/Week 11/gradient.md",
     "MATH1116/Analysis/Week 11/partial derivative.md",
