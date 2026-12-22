@@ -1,13 +1,16 @@
 Question 1 Outline your reasons for wanting to enrol in the PhB (Honours) - Science program. (1000 character limit)
 
-My reasons for wanting to enrol in the PhB program are mainly related to the ability to conduct undergraduate research, the freedom I have to choose more advanced courses, and the freedom to enrol under a wide variety of scientific disciplines. Under my 60 units at ANU, I have already enrolled in many different disciplines. It is precisely this ability that has allowed me to find my interest in mathematics, which is a field I had no interest in before I enrolled at ANU. Finally, while undergraduate research is possible outside of the PhB, the program obviously lends itself to much more opportunities. There are some ideas I already would like to do in semester 1. Finally, having an academic advisor will be very helpful. 
+My reasons for wanting to enrol in the PhB program are mainly related to the ability to conduct undergraduate research, the freedom I have to choose more advanced courses, and the freedom to enrol under a wide variety of scientific disciplines. Under my 60 units at ANU, I have already enrolled in many different disciplines. It is precisely this that has allowed me to find my interest in mathematics, which is a field I had no interest in before I enrolled at ANU. Finally, while undergraduate research is possible outside of the PhB, the program obviously lends itself to much more opportunities. There are some projects I would already like to do in semester 1 2027 that a PhB enrolment would make easier to undergo. 
 
 
 Question 2 List any academic achievements, educational/scholastic activities or experiences you would like to be considered during your application. (1000 character limit) 
 Another
 
 
-One of my proudest achievements at ANU was enrolment and completion of MATH1116 without having done MATH1115 or even high level mathematics in high school. I believe opportunities like these are possible at ANU, which potentially has changed the trajectory of my life completely, and I appreciate 
+One of my proudest achievements at ANU was enrolment and completion of MATH1116 without having done MATH1115 or even high level mathematics in high school. I believe opportunities like these are possible at ANU, which has changed my academic career significantly.
+
+I enrolled and completed ANU extension chemistry during my years 11 and 12. 
+I have built several machine learning models based in a variety of 
 
 
 
