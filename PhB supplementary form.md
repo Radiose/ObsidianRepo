@@ -1,6 +1,9 @@
 Question 1 Outline your reasons for wanting to enrol in the PhB (Honours) - Science program. (1000 character limit)
 
-My reasons for wanting to enrol in the PhB program are mainly related to the ability to conduct undergraduate research, the freedom I have to choose more advanced courses, and the freedom to enrol under a wide variety of scientific disciplines. Under my 60 units at ANU, I have already enrolled in many different disciplines. It is precisely this that has allowed me to find my interest in mathematics, which is a field I had no interest in before I enrolled at ANU. Finally, while undergraduate research is possible outside of the PhB, the program obviously lends itself to much more opportunities. There are some projects I would already like to do in semester 1 2027 that a PhB enrolment would make easier to undergo. 
+My reasons for wanting to enrol in the PhB program are related to the ability to conduct undergraduate research, the freedom I have to choose more advanced courses, and the freedom to enrol under a wide variety of scientific disciplines. Under my 60 units at ANU, I have already enrolled in many different disciplines. It is precisely this that has allowed me to find my interest in mathematics, which is a field I had no interest in before I enrolled at ANU. 
+
+
+This academic freedom extends to extended projects and research. I am strongly considering taking postgraduate studies in the future. The PhB will develop my research skills far greater than a more typical degree would. There are some projects and research questions I already want to start in s1 2027, and enrolling in the PhB would allow me to begin these. Studying the PhB would allow me to truly challenge myself and get the most out of my education at ANU. 
 
 
 Question 2 List any academic achievements, educational/scholastic activities or experiences you would like to be considered during your application. (1000 character limit) 
@@ -10,7 +13,8 @@ Another
 One of my proudest achievements at ANU was enrolment and completion of MATH1116 without having done MATH1115 or even high level mathematics in high school. I believe opportunities like these are possible at ANU, which has changed my academic career significantly.
 
 I enrolled and completed ANU extension chemistry during my years 11 and 12. 
-I have built several machine learning models in the last 5 years spanning domains including healthcare and natural language processing. 
+
+I have built several machine learning models in the last 5 years spanning domains including healthcare and natural language processing. I have achieved decent results, but have lacked a formal understanding of the systems.
 
 
 
