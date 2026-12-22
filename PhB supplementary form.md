@@ -10,9 +10,7 @@ Another
 One of my proudest achievements at ANU was enrolment and completion of MATH1116 without having done MATH1115 or even high level mathematics in high school. I believe opportunities like these are possible at ANU, which has changed my academic career significantly.
 
 I enrolled and completed ANU extension chemistry during my years 11 and 12. 
-I have built several machine learning models based in a variety of 
-
-
+I have built several machine learning models in the last 5 years spanning domains including healthcare and natural language processing. 
 
 
 
@@ -25,6 +23,8 @@ Though physically extreme, the real challenge was mental. I thought my feet woul
 
 Question 4 Outline the strategies you implement to manage your time and balance competing priorities/demands. (1000 character limit)
 
-The first thing I always do is to use a calendar. I make sure to understand when each assessment is due from school, when each of my shifts from work are, when my other priorities are etc. This way, I stay consistently on top of everything else. Another thing I do is to keep a consistent sleep schedule. I notice when I don't stay consistent, I'm not as sharp, and waste time.
+The crux of my strategy is a combination of long term planning and strong decisiveness.
 
-One important thing I tend to do is to scope out objectives before I embark on them. This often takes the form of non trivial amounts of research into courses before I enrol. I am not afraid to study difficult courses, but understand that to get the most out of my education, sometimes its wiser to drop the course load to ensure deep understanding of courses I enrol into. I also am not afraid of making hard decisions, like taking weeks off from work near exam periods, or dropping my exercise routine for a few days to finish assignments. The most important thing is consistency, and staying on top of work. 
+The first thing I do is use a calendar. I make sure to understand when each assessment is due, when each of my shifts from work are, and my other priorities. This way, I stay on top of everything. I also keep a consistent sleep schedule. I notice when I don't stay consistent, I'm not as sharp, and waste time.
+
+I scope out objectives before I embark on them. For example, this often takes the form of non-trivial research into university courses before enrolling. Realistic expectations of how much work one can get done is important; for example, during exam sessions, I let my boss know several weeks beforehand that I cannot work, I will drop to 3 courses in busy semesters, I will take time off my exercise regime when necessary. I understand that sacrifices must be made and weigh what I want to achieve in a set time period carefully, whether that be career wise, health wise, or otherwise.
