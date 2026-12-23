@@ -5,6 +5,9 @@ My reasons for wanting to enrol in the PhB program are related to the ability to
 This academic freedom extends to projects and research. I am strongly considering taking postgraduate studies in the future. The PhB will develop my research skills far greater than a more typical degree would. There are some projects and research questions I already want to start in s1 2027, and enrolling in the PhB would allow me to begin these. Studying the PhB would allow me to truly challenge myself and get the most out of my education at ANU. 
 
 
+
+
+
 Question 2 List any academic achievements, educational/scholastic activities or experiences you would like to be considered during your application. (1000 character limit) 
 Another
 
