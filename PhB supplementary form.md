@@ -2,7 +2,7 @@ Question 1 Outline your reasons for wanting to enrol in the PhB (Honours) - Scie
 
 My reasons for wanting to enrol in the PhB program are related to the ability to conduct undergraduate research, the freedom I have to choose more advanced courses, and the freedom to enrol under a wide variety of scientific disciplines. Under my 60 units at ANU, I have already enrolled in many different disciplines. It is precisely this that has allowed me to find my interest in mathematics, which is a field I had no interest in before I enrolled at ANU. 
 
-This academic freedom extends to projects and research. I am strongly considering taking postgraduate studies in the future. The PhB will develop my research skills far greater than a more typical degree would. There are some projects and research questions I already want to start in s1 2027, and enrolling in the PhB would allow me to begin these. Studying the PhB would allow me to truly challenge myself and get the most out of my education at ANU. 
+This academic freedom extends to projects and research. I am strongly considering taking postgraduate studies in the future. The PhB will develop my research skills far greater than a more typical degree would. Projects surrounding applications of AI Studying the PhB would allow me to truly challenge myself and get the most out of my education at ANU. 
 
 
 
