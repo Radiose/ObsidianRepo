@@ -11,4 +11,5 @@ RL control of a stochastic lac operon
 - Agent chooses the inducer to steer cells towards a particular expression level 
 Questions include: Partial observability, noise, robustness(policy trained under one parameter performing under another)
 
-Then, after training, fix the policy. 
+Then, after training, fix the policy - treat policy plus stochastic model as a [[markov chain]]. Then, check a property such as "probability the system leaves the target range within T steps is below 0.05" using statistical model checking. 
+
